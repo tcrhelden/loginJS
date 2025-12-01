@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inloggen</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="login-container">
+        <h1>Inloggen</h1>
+        <form id="login-form">
+            <label for="username">Gebruikersnaam:</label>
+            <input type="text" id="username" required>
+            
+            <label for="password">Wachtwoord:</label>
+            <input type="password" id="password" required>
+            
+            <button type="button" onclick="login()">Inloggen</button>
+        </form>
+        <div id="notification"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

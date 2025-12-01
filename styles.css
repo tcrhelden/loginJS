@@ -1,0 +1,226 @@
+/* ========================================
+   ALGEMENE STYLING
+   ======================================== */
+
+/* Reset margins, padding en zet box-sizing voor alle elementen */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body styling - geldt voor alle pagina's */
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: #333;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* Hoofdtitels - centraal geplaatst */
+h1 {
+    color: #333;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+
+/* ========================================
+   LOGIN PAGINA STYLING
+   ======================================== */
+
+/* Container voor login formulier - gecentreerd op pagina */
+.login-container {
+    max-width: 400px;
+    margin: auto;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Formulier layout - verticaal gestapeld */
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+/* Labels boven input velden */
+label {
+    margin-bottom: 5px;
+    color: #333;
+}
+
+/* Input velden styling */
+input {
+    margin-bottom: 15px;
+    padding: 8px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+/* Standaard button styling voor login */
+button {
+    padding: 10px;
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+/* Hover effect voor login button */
+button:hover {
+    background-color: #0056b3;
+}
+
+/* Notificatie bericht onder login formulier */
+#notification {
+    margin-top: 15px;
+    color: red;
+    font-weight: bold;
+    text-align: center;
+}
+
+
+/* ========================================
+   DASHBOARD PAGINA STYLING
+   ======================================== */
+
+/* Container voor dashboard content - max breedte met centrering */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Header met titel en uitlog button */
+header {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+/* Uitlog button styling */
+.logout-btn {
+    background: #e74c3c;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+/* Hover effect voor uitlog button */
+.logout-btn:hover {
+    background: #c0392b;
+}
+
+/* Grid layout voor dashboard cards - responsive */
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+/* Individuele card styling */
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+/* Card titel styling */
+.card h2 {
+    color: #667eea;
+    margin-bottom: 15px;
+    font-size: 22px;
+}
+
+/* Saldo bedrag weergave - groot en groen */
+.balance {
+    font-size: 36px;
+    font-weight: bold;
+    color: #27ae60;
+    margin: 10px 0;
+}
+
+/* Info rijen binnen cards - label en waarde naast elkaar */
+.info-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 0;
+    border-bottom: 1px solid #eee;
+}
+
+/* Laatste info rij heeft geen border onderaan */
+.info-row:last-child {
+    border-bottom: none;
+}
+
+/* Label tekst in info rijen */
+.label {
+    color: #666;
+}
+
+/* Waarde tekst in info rijen */
+.value {
+    color: #333;
+    font-weight: bold;
+}
+
+/* Button styling binnen cards - volle breedte */
+.btn {
+    background: #667eea;
+    color: white;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-top: 15px;
+    width: 100%;
+}
+
+/* Hover effect voor card buttons */
+.btn:hover {
+    background: #5568d3;
+}
+
+/* Transactielijst - geen bullets */
+.transactions {
+    list-style: none;
+}
+
+/* Individuele transactie items - label en bedrag naast elkaar */
+.transactions li {
+    padding: 12px;
+    border-bottom: 1px solid #eee;
+    display: flex;
+    justify-content: space-between;
+}
+
+/* Laatste transactie heeft geen border onderaan */
+.transactions li:last-child {
+    border-bottom: none;
+}
+
+/* Positief transactiebedrag - groen voor inkomsten */
+.transaction-amount.positive {
+    color: #27ae60;
+    font-weight: bold;
+}
+
+/* Negatief transactiebedrag - rood voor uitgaven */
+.transaction-amount.negative {
+    color: #e74c3c;
+    font-weight: bold;
+}
